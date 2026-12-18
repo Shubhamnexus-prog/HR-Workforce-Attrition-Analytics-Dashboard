@@ -138,8 +138,7 @@ HR-Analytics/
 ## 📄 Project Report
 
 The detailed project documentation and analysis report are available in the Reports folder.
-
-📑 **[View HR Analytics Project Report](HR%20Analystic/HR Analystic/HR_Analytics_Project_Report_Shubham_Gupta.pdf)**
+📑 **[View HR Analytics Project Report](HR%20Analystic/HR_Analytics_Project_Report_Shubham_Gupta.pdf)**
 
 ## 💡 Key Skills Demonstrated
 
