@@ -119,7 +119,7 @@ HR-Analytics/
 
 ### 1. HR Overview Dashboard
 
-![HR Overview Dashboard](HR Analystic/HR_Overview.png)
+[alt text](HR_Overview.png)
 
 ### 2. Employee Analysis Dashboard
 
