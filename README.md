@@ -5,7 +5,6 @@
 **Created by: Shubham Gupta**
 
 ---
-
 ## 📌 Project Overview
 
 The HR Workforce & Attrition Analytics Dashboard is an end-to-end data analytics project designed to help organizations understand employee workforce trends, salary distribution, demographics, and attrition patterns.
